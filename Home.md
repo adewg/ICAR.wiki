@@ -13,7 +13,8 @@ The members are appointed by ICAR and collaborate on a voluntary basis. The obje
 * Conduct and report the results of periodic international surveys on practices for exchanging data between recording devices and databases.
 * Develop, and promote systems and standards for: data exchange, data certification and data validation, which will form the basis of a service that sICAR may provide to members of ICAR on a user-pays basis.
 * Facilitate and co-ordinate international collaboration in all aspects of animal data exchange, with relevant groups including; ISO, UN-CEFACT, and Smart Dairy Farming.
-The home page of the working group is on the [ICAR web site](https://www.icar.org/index.php/technical-bodies/working-groups/animal-data-exchange-wg/).
+
+For more information, including current members, visit the [home page of the working group](https://www.icar.org/index.php/technical-bodies/working-groups/animal-data-exchange-wg/).
 
 # Using the ADE Standards
 The ADE Standards are designed to be implemented by:
@@ -21,12 +22,24 @@ The ADE Standards are designed to be implemented by:
 * Farm equipment, system, and sensor manufacturers;
 * Farm and agricultural software developers;
 * Service providers, advisory services, and researchers.
+
 You don't need to be a member of ICAR in order to use the standards (although [there are many benefits to membership](https://www.icar.org/index.php/about-us-icar-facts/membership/)).
 
 The sections below describe how you might implement the standards as a service (implementing one or more APIs), or as a client application (accessing an API provided by one or more services), but it is also possible to be both a client and a server, or to use the data model in peer-to-peer communications over other protocols.
 
 ## Design principles
-The
+The ADE standards are intended to be used in a wide variety of industry applications. As a result, the priorities of the working group are in order:
+1. Defining a robust and documented data model at appropriate granularity that allows it to be used for a variety of purposes, extended, and to support a variety of permission models (including granting access to some data types and not others).
+2. Defining an API specification that behaves consistently - implementing standard [status codes](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml), [query string](https://tools.ietf.org/html/rfc3986#section-3.4) filtering and pagination.
+3. Making the API specification able to be navigated or predicted by specification of the URL path, and/or by linking.
+
+In our model, each resource:
+* Groups related data fields;
+* Is as small as possible (does not include unrelated information);
+* Has the smallest possible set of mandatory fields, allowing it to be used for many purposes;
+* Can be extended through revisions to the standard, OR by application-specific extensions.
+
+When consuming the data, use a tolerant-reader pattern. If there are any fields in the message that you do not recognise, simply ignore them. This allows the standard to add new fields while maintaining backwards compatibility.
 
 ## Implementing a client application
 
