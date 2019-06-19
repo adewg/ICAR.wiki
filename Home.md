@@ -35,6 +35,7 @@ The ADE standards are intended to be used in a wide variety of industry applicat
 
 In our model, each resource:
 * Groups related data fields;
+* Has its own URL (it is possible to get to the exact resource, even if the resource may also be returned in an array or a list of items);
 * Is as small as possible (does not include unrelated information);
 * Has the smallest possible set of mandatory fields, allowing it to be used for many purposes;
 * Can be extended through revisions to the standard, OR by application-specific extensions.
