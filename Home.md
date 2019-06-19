@@ -43,10 +43,13 @@ In our model, each resource:
 When consuming the data, use a tolerant-reader pattern. If there are any fields in the message that you do not recognise, simply ignore them. This allows the standard to add new fields while maintaining backwards compatibility.
 
 ## Implementing a client application
+todo: Provide introductory information here and link to a dedicated page with more information.
 
 ## Implementing a service
+todo: Provide introductory information here and link to a dedicated page with more information.
 
 # Understanding the Data Model
+todo: Provide introductory information here and link to a dedicated page with more information.
 
 # Roadmap
-
+todo: Agree and document the roadmap.
