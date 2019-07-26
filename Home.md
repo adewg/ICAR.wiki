@@ -48,9 +48,8 @@ Most developers should be familiar with REST and JSON files. To simply view the 
 Or, for convenience, use the following URL to have a preview in the free Redoc tool: 
 [view exampleUrlScheme.json](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json)
 
-When consuming the data, use a tolerant-reader pattern. If there are any fields in the message that you do not recognise, simply ignore them. This allows the standard to add new fields while maintaining backwards compatibility.
+For more details, please see [Implementing a Client Application](https://github.com/adewg/ICAR/wiki/Implementing-a-client-application).
 
-todo: Provide introductory information here and link to a dedicated page with more information.
 
 ## Implementing a service
 todo: Provide introductory information here and link to a dedicated page with more information.
