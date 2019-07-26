@@ -27,7 +27,7 @@ You don't need to be a member of ICAR in order to use the standards (although [t
 
 The sections below describe how you might implement the standards as a service (implementing one or more APIs), or as a client application (accessing an API provided by one or more services), but it is also possible to be both a client and a server, or to use the data model in peer-to-peer communications over other protocols.
 
-## Design principles
+## Design Principles
 The ADE standards are intended to be used in a wide variety of industry applications. As a result, the priorities of the working group are in order:
 1. Defining a robust and documented data model at appropriate granularity that allows it to be used for a variety of purposes, extended, and to support a variety of permission models (including granting access to some data types and not others).
 2. Defining an API specification that behaves consistently - implementing standard [status codes](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml), [query string](https://tools.ietf.org/html/rfc3986#section-3.4) filtering and pagination.
@@ -41,7 +41,7 @@ In our model, each resource:
 * Can be extended through revisions to the standard, OR by application-specific extensions.
 
 
-## Implementing a client application
+## Implementing a Client Application
 
 Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor.  
 
@@ -51,9 +51,9 @@ Or, for convenience, use the following URL to have a preview in the free Redoc t
 For more details, please see [Implementing a Client Application](https://github.com/adewg/ICAR/wiki/Implementing-a-client-application).
 
 
-## Implementing a service
+## Implementing a Service
 
-For more detailson implementing an ICAR ADE compatible service, please see [Implementing a Client Application](https://github.com/adewg/ICAR/wiki/Implementing-a-service).
+For more detailson implementing an ICAR ADE compatible service, please see [Implementing a Service](https://github.com/adewg/ICAR/wiki/Implementing-a-service).
 
 # Understanding the Data Model
 todo: Provide introductory information here and link to a dedicated page with more information.
