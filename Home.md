@@ -52,11 +52,8 @@ For more details, please see [Implementing a Client Application](https://github.
 
 
 ## Implementing a service
-todo: Provide introductory information here and link to a dedicated page with more information.
 
-The standard aims to cover most cases in a generic way. However, there will always be regional differences or vendor specific fields that may be required to be part of a message. You are free to simply add more fields to your messages than described in the standard. When doing so, please take note of the following recommendations:
-- Consider if your field is potentially standardizable. If other regions or vendors may require something similar, define it in such a way that it may become part of the standard at one time. By doing this, no technical changes may be required by the time a new version comes out which includes this field.
-- If your field is not potentially standardizable, then make sure that the name you choose does not potentially conflict with future fields. E.g., use a prefix for your region or company name.
+For more detailson implementing an ICAR ADE compatible service, please see [Implementing a Client Application](https://github.com/adewg/ICAR/wiki/Implementing-a-service).
 
 # Understanding the Data Model
 todo: Provide introductory information here and link to a dedicated page with more information.
