@@ -1,5 +1,3 @@
-# Implementing a Client Application
-
 This page describes the ICAR ADE standard from a client perspective; what do you need to know to _use_ the API's as described by the standard. You don't need to be a member of ICAR in order to use the standards (although [there are many benefits to membership](https://www.icar.org/index.php/about-us-icar-facts/membership/)).
 
 For more general information on ICAR and this standard, see [About ICAR and the Animal Data Exchange Working Group](https://github.com/adewg/ICAR/wiki).
