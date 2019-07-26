@@ -40,13 +40,24 @@ In our model, each resource:
 * Has the smallest possible set of mandatory fields, allowing it to be used for many purposes;
 * Can be extended through revisions to the standard, OR by application-specific extensions.
 
-When consuming the data, use a tolerant-reader pattern. If there are any fields in the message that you do not recognise, simply ignore them. This allows the standard to add new fields while maintaining backwards compatibility.
 
 ## Implementing a client application
+
+Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor.  
+
+Or, for convenience, use the following URL to have a preview in the free Redoc tool: 
+[view exampleUrlScheme.json](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json)
+
+When consuming the data, use a tolerant-reader pattern. If there are any fields in the message that you do not recognise, simply ignore them. This allows the standard to add new fields while maintaining backwards compatibility.
+
 todo: Provide introductory information here and link to a dedicated page with more information.
 
 ## Implementing a service
 todo: Provide introductory information here and link to a dedicated page with more information.
+
+The standard aims to cover most cases in a generic way. However, there will always be regional differences or vendor specific fields that may be required to be part of a message. You are free to simply add more fields to your messages than described in the standard. When doing so, please take note of the following recommendations:
+- Consider if your field is potentially standardizable. If other regions or vendors may require something similar, define it in such a way that it may become part of the standard at one time. By doing this, no technical changes may be required by the time a new version comes out which includes this field.
+- If your field is not potentially standardizable, then make sure that the name you choose does not potentially conflict with future fields. E.g., use a prefix for your region or company name.
 
 # Understanding the Data Model
 todo: Provide introductory information here and link to a dedicated page with more information.
