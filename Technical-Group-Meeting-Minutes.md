@@ -1,0 +1,8 @@
+The technical group meets approximately every two weeks. Please contact the maintainers if you would like to participate in a technical group meeting.
+
+Participants in the technical group are encouraged to have their organisations [join ICAR](https://www.icar.org/index.php/about-us-icar-facts/membership/how-to-apply-for-icar-membership/) (for instance as associate members). Members of the overall Animal Data Exchange Working Group itself (as opposed to the technical meetings) must be ICAR members and are appointed following the ICAR [instructions](https://www.icar.org/index.php/technical-bodies/instructions-for-scs-wgs-and-tfs/).
+
+The minutes of meetings, where possible, are recorded here.
+
+22 November 2019
+
