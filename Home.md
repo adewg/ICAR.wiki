@@ -16,6 +16,8 @@ The members are appointed by ICAR and collaborate on a voluntary basis. The obje
 
 For more information, including current members, visit the [home page of the working group](https://www.icar.org/index.php/technical-bodies/working-groups/animal-data-exchange-wg/).
 
+The minutes of the technical group are [[available on this Wiki|Technical-Group-Meeting-Minutes]].
+
 # Using the ADE Standards
 The ADE Standards are designed to be implemented by:
 * Herd recording organisations, including national bodies, species and breed societies;
