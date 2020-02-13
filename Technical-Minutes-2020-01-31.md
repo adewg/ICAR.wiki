@@ -1,6 +1,6 @@
 # ICAR Animal Data Exchange Working Group – Technical meeting 31 January 2020
-Apologies: Kor, David, Conny, Beate, Henning 
-In attendance: Andrew, Andreas, Anton, Arjan, Bert, Erwin, John, Sven.
+* Apologies: Kor, David, Conny, Beate, Henning 
+* In attendance: Andrew, Andreas, Anton, Arjan, Bert, Erwin, John, Sven.
 
 ## 1. Open source licence ([GitHub issue 10]( https://github.com/adewg/ICAR/issues/10))
 * Noted that the [Apache 2.0 Licence](https://www.apache.org/licenses/LICENSE-2.0) has been approved by the full Working Group, by ICAR management, and by almost all contributors. Waiting on one more confirmation, then will publish on GitHub.
