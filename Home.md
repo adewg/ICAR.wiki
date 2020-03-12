@@ -77,7 +77,7 @@ The primary resources are:
 ### Milking
 * [icarMilkingVisitResource] - an event that documents a milking visit. A milking visit is thevisit of a cow to a milking machine (e.g. a robot) to get milked. The resource gives information about the milking position, the amount of milk, eventually characteristics of the milk and eventually quarte information. It can also contain information about sample bottles in case samples need to be collected for analysis.
 * [icarMilkingDryOffEventResource] - an event that documents drying off an animal at the end of lactation.
-* [icarLactationResource] - This resource defines the contents of a lactation. It also can contain standardized lactatiosn like 305 day lactations
+* [icarLactationResource] - This resource defines the contents of a lactation. It also can contain standardized lactations like 305 day lactations
 * [icarTestDayResultEventResource] - When a milk recording occured at a farm, the results of that testday is delivered in this resource. This contains the day production and the milk characteristics measured on the testday.
 
 ### Reproduction
