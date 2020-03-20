@@ -1,6 +1,3 @@
-# icarMetaDataResource
-[Link to JSON Schema Source](./../blob/master/Release%20Candidate%20Messages/icarMetaDataResource.json)
-
 The ICAR ADE MetaData type is intended to be used as a sub-component in all "resources".
 Its properties are based on [Dublin Core](https://www.dublincore.org/specifications/) elements.
 
