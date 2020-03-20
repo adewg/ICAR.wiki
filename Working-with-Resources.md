@@ -1,6 +1,8 @@
-# Working with Resources
+# About Resources
 Resources are the main objects that you can GET (and where supported, POST, PUT, or PATCH) using ICAR ADE APIs.
 Resource schemas form a heirarchy inherited from the base *icarResource*, using the JSON Schema *allOf* keyword.
+
+You will find resources in the **/resources** folder within the JSON code.
 
 
 ## icarResource
