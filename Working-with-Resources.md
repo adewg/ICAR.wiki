@@ -9,7 +9,7 @@ You will find resources in the **/resources** folder within the JSON code.
 ## icarResource
 This schema defines the self-link *@id* which is used to find the URL of a resource.
 This is useful when you retrieve an collection of resources, and then need to know the URL to a single resource instance.
-The schema also embeds a meta data type (*meta*, of type *icarMetaDataType*). This defines attributes such as the date the resource was last modified.
+The schema also embeds a meta data type (*meta*, of type [[icarMetaDataType | icarMetaDataType]]). This defines attributes such as the date the resource was last modified.
 
 ## icarAnimalCoreResource
 This schema defines the core description of an animal, including its identity, parentage, and other static or slowly varying characteristics. 
