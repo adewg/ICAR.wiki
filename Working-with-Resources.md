@@ -4,6 +4,7 @@ Resource schemas form a heirarchy inherited from the base *icarResource*, using 
 
 You will find resources in the **/resources** folder within the JSON code.
 
+![Resource inheritance](https://github.com/adewg/ICAR/blob/master/wiki-images/Resources.png)
 
 ## icarResource
 This schema defines the self-link *@id* which is used to find the URL of a resource.
