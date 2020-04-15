@@ -24,4 +24,9 @@ We agreed that ideas should be prepared as "Issues". First noting the idea, then
 * Herd level events
 * Inventory of feed - there might be some relationship between this and the AgGateway work on inventory and bill of materials.
 
+## 5. Introductions
+We had introductions from new attendees:
+* Thomas Pekeler - VIT/IDDEN
+* Thomas Dorka - GEA
+
 **Next meeting delayed until 16 March at 9am CET**
