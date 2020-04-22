@@ -22,13 +22,7 @@ The ADE standards are intended to be used in a wide variety of industry applicat
 2. Defining an API specification that behaves consistently - implementing standard [status codes](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml), [query string](https://tools.ietf.org/html/rfc3986#section-3.4) filtering and pagination.
 3. Making the API specification able to be navigated or predicted by specification of the URL path, and/or by linking.
 
-In our model, each resource:
-* Groups related data fields;
-* Has its own URL (it is possible to get to the exact resource, even if the resource may also be returned in an array or a list of items);
-* Is as small as possible (does not include unrelated information);
-* Has the smallest possible set of mandatory fields, allowing it to be used for many purposes;
-* Can be extended through revisions to the standard, OR by application-specific extensions.
-
+You should read our full [[design principles | Design Principles]] in order to understand how to use and contribute to the standard.
 
 ## Implementing a Client Application
 
