@@ -24,8 +24,13 @@ The ADE standards are intended to be used in a wide variety of industry applicat
 
 You should read our full [[design principles | Design Principles]] in order to understand how to use and contribute to the standard.
 
-## Implementing a Client Application
+## Understanding the Data Model
+The data model attempts to represent real world entities, such as animals, and observations or activities that may occur on those entities. These entities are termed "resources".
+* You can [[learn more about the resource model | Working with Resources]]
+* [[See current list of resources and events | Resource entities]]
 
+
+## Implementing a Client Application
 Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor.  
 
 For example, to open it in the popular Swagger Editor: [Editor](http://editor.swagger.io/?url=https://raw.githubusercontent.com/adewg/ICAR/master/Release%20Candidate%20Messages/exampleUrlScheme.json)
@@ -36,40 +41,5 @@ For more details, please see [Implementing a Client Application](https://github.
 
 
 ## Implementing a Service
-
 For more detailson implementing an ICAR ADE compatible service, please see [Implementing a Service](https://github.com/adewg/ICAR/wiki/Implementing-a-service).
 
-# Understanding the Data Model
-The data model attempts to represent real world entities, such as animals, and observations or activities that may occur on those entities. These entities are termed "resources".
-
-## Primary Resources
-The primary resources are:
-* [icarMetaDataResource] - a sub-resource that provides meta-data about the creation, publication, or modification of a data entity.
-* [icarAnimalCoreResource] - represents an animal, a key concept within the ICAR ADE data model.
-* [icarEventCoreResource] - the base class on which all events (observations or actions) are based.
-
-## Event Types
-### Animal registration and movement
-* [icarMovementArrivalResource] - an event that documents the arrival of an animal at a location or herd.
-* [icarMovementBirthRegistrationResource] - an event that documents the initial registration of an animal.
-* [icarMovementDeathResource] - an event that documents the death of an animal.
-* [icarMovementDepartureResource] - an event that documents the departure of an animal from a location or herd.
-
-### Milking
-* [icarMilkingVisitResource] - an event that documents a milking visit. A milking visit is thevisit of a cow to a milking machine (e.g. a robot) to get milked. The resource gives information about the milking position, the amount of milk, eventually characteristics of the milk and eventually quarte information. It can also contain information about sample bottles in case samples need to be collected for analysis.
-* [icarMilkingDryOffEventResource] - an event that documents drying off an animal at the end of lactation.
-* [icarLactationResource] - This resource defines the contents of a lactation. It also can contain standardized lactations like 305 day lactations
-* [icarTestDayResultEventResource] - When a milk recording occured at a farm, the results of that testday is delivered in this resource. This contains the day production and the milk characteristics measured on the testday.
-
-### Reproduction
-* [icarReproAbortionEventResource] - an event that documents when it is observed that an abortion has taken place.
-* [icarReproInseminationEventResource] - an event that documents mating or insemination.
-* [icarReproParturitionEventResource] - an event that documents parturition; an animal giving birth.
-* [icarReproPregnancyDiagnosisEventResource] - an event that documents a pregnancy check or diagnosis.
-
-Two supporting resources are used with the Insemination event. These are broken out as separate resources as they may be used in other events or workflows in the future, separate from an Insemination event.
-* [icarReproEmbryoResource] - documents details of an embryo that is collected or transferred.
-* [icarReproSemenStrawResource] - documents details of a semen straw that is collected or used.
-
-# Roadmap
-todo: Agree and document the roadmap.
