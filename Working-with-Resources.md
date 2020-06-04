@@ -20,3 +20,5 @@ This schema defines a resource for describing devices used to gather data and me
 ## icarEventCoreResource
 This schema is a base class for all animal events. It defines a unique *id* for each event, the event date and time (*eventDateTime*), and provides the identity of the *animal* and the *location* at which the event was recorded.
 Specific schemas for each event type all include icarEventResource using the JSON Schema *allOf* keyword.
+
+A note regarding *eventDateTime*: When specifying dates in icarEventResource and other ICAR entities, date times MUST specify time zone, and SHOULD generally use UTC (using the special "Z" designator as per IS8601 and W3C guidelines).
