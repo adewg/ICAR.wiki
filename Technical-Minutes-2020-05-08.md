@@ -1,5 +1,5 @@
 # ICAR Animal Data Exchange Working Group – Technical meeting 8 May 2020
-* In attendance: Andrew C, Anton H, Arjan L, Beate MF, Bert VL, Craig V, David B, Erwin S, John M, Kor O, Marvin R, Michael J, Mike L, Peter B, Thomas D, Thomas P.
+* In attendance: Andrew C, Anton H, Arjan L, Beate MF, Bert VL, Craig V, Erwin S, Kor O, Marvin R, Michael J, Mike L, Peter B, Thomas P.
 
 ## Agenda:
 1. Introductions
