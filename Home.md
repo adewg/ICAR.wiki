@@ -33,9 +33,8 @@ The data model attempts to represent real world entities, such as animals, and o
 ## Implementing a Client Application
 Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor.  
 
-For example, to open it in the popular Swagger Editor: [Editor](http://editor.swagger.io/?url=https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json)
-Or, for convenience, use the following URL to have a preview in the free Redoc tool: 
-[view exampleUrlScheme.json](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json)
+For example, to open it in the popular [Swagger Editor](http://editor.swagger.io/?url=https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json).
+
 
 For more details, please see [Implementing a Client Application](https://github.com/adewg/ICAR/wiki/Implementing-a-client-application).
 
