@@ -32,6 +32,10 @@ In other cases, you may need to be able to filter on a range. For example, all a
 
 In some cases, there is no direct field which can be used to implement a filter. For example, if you want to known which animals are available at a location at a specific point in time is _derived data_: you need to listen to all _arrivals_ and _departures_. If the server has implemented this using events, then even for the server it may not be trivial to answer. If the server does want to support a filter for this use case, the ADE standard will provide recommended names for them. 
 
+### Synchronization filters
+
+A client may need to synchronise its state with a server. For that it can be necessary to track changes from a specific source from a specific point in time. As such, filters like 'modifiedFrom' and 'source' are RECOMMENDED. 
+
 ### Recommended filter name list
 We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management.
 
