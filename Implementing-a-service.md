@@ -28,6 +28,8 @@ Device data that is published via a cloud could instead use the cloud server's c
 
 There is a scenario that we do not cover in this specification: in case a device with a local clock has drifted too much, an operator may decide to reset its clock either forward or backward. If it is reset backward in time, clients may miss data recorded in that correction period. In case of such a hard reset, clients should be prepared to recapture a larger period in time. How to detect this is out of the scope of the spec and assumed a manual proces, similar to reparations needed with hardware failure or other kinds of data loss. In this scenario, the client should be able to rely on the ‘eventId’ being unique for the ’source’. 
 
-Your service should also allow queries to be made based on the 'modified' and 'source' parameters. The recommended URL scheme allows to query for ‘modified >= x and source = y’. 
+Your service should also allow queries to be made based on the 'modified' and 'source' parameters. The recommended URL scheme allows to query for ‘modifiedFrom >= x and source = y’. 
+
+See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
 
 If your device cannot meet these requirements, please contact us. The WG discussed future extensions: if messages (or rather, devices) are defined for which relying on a datetime ('modified') cannot be implemented, the standard could define a tolerance period for those messages (e.g. it cannot go back in time more than 24hrs), or the standard could be extended with specific synchronization fields (for example, a specialized Sync group with sourceID and syncOffset allowing other synchronization methods). This will be considered only when these messages present itself with a use case. 
