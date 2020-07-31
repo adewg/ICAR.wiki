@@ -1,4 +1,4 @@
-This page is not official (yet) and needs to be reviewed. 
+Work in progress: This page is not official (yet) and needs to be reviewed. 
 ***
 
 ## Context
@@ -26,9 +26,13 @@ If your filter is not potentially standardisable, then make sure that the name y
 ### Field based filters
 In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned.
 
-### Ranged filters
+In other cases, you may need to be able to filter on a range. For example, all animals born in a specific period. Here, we can again use the field name (`birthDate`) and use a suffix indicating the beginning and/or ending of the period. `birthDateFrom=2020-01-01` and `birthDateTo=2020-02-01` should give you all animals born in January 2020.
+
+### Specialized filters
+
+In some cases, there is no direct field which can be used to implement a filter. For example, if you want to known which animals are available at a location at a specific point in time is _derived data_: you need to listen to all _arrivals_ and _departures_. If the server has implemented this using events, then even for the server it may not be trivial to answer. If the server does want to support a filter for this use case, the ADE standard will provide recommended names for them. 
 
 ### Recommended filter name list
-* should be in the repo
+We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management.
 
  
