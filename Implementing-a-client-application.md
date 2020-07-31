@@ -22,6 +22,6 @@ There is a scenario that we do not cover in this specification: in case a device
 
 The url scheme should thus allow to query for ‘modified >= x and source = y’. Alternatively, a client could query with ‘modified in last z hours and source = y’. The latter does not require the client to keep the modified date but has to take into account a possible drift between the clock of the source and the clock of the client. 
 
-TODO: specify this in the recommended url scheme
+See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
 
 The WG also discussed future extensions: if messages (or rather, devices) are defined for which relying on a monotonically increasing datetime ('modified') cannot be implemented, the standard could define a tolerance period for those messages (e.g. it cannot go back in time more than 24hrs), or the standard could be extended with specific synchronization fields (for example, a specialized Sync group with sourceID and syncOffset allowing other synchronization methods). This will be considered when these messages or devices present itself with a use case. 
