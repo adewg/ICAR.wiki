@@ -1,0 +1,34 @@
+This page is not official (yet) and needs to be reviewed. 
+***
+
+## Context
+Many use cases only need a specific subset of a resource. For example, when querying the `animals` endpoint in the registration API, you may be interested in only the _alive_ animals, the ones that were on the farm in a specific period, or maybe the ones that require attention. 
+Some filters are quite common, others are very use-case specific. Selecting on a date range is very common. Not all filters are as easy to implement. For example: the 'requires attention' filter may be easy to implement for servers that work closely with a farmer and have task-lists etc implemented, but not so much for basic registration systems. 
+
+Providing proper filters on an endpoint may reduce the load on the server (since it can deliver less data) but only if that filter is easily added / readily available for that server. A client can always filter out the animals it needs for a specific use case, provided that it has the information need to do so. As such, within ICAR ADE, filters are not compulsory. Instead, the standard focuses on creating common names for possible filters. However, a client cannot depend on the data source implementing that filter. Common filters, specifically the ones that filter on required data in the message, should be easily implemented and as such are recommended to any data source. 
+
+(As a side note: discovery of which filters are available for a data source is a topic we are investigating.)
+
+## ICAR ADE standard
+
+The ADE standard thus states:
+* a server MAY implement any filter it deems relevant for an endpoint
+* a server SHOULD implement RECOMMENDED filters
+* whenever a server implements a filter, it MUST use the naming conventions as provided by the standard
+
+When no naming convention exists for a filter, a server can choose its own name, keeping the back- and forward compatibility rules in mind:
+
+Consider if your filter is potentially standardisable. If other regions or vendors may require something similar, define it in such a way that it may become part of the standard at one time. By doing this, no technical changes may be required by the time a new version comes out which includes this filter.
+If your filter is not potentially standardisable, then make sure that the name you choose does not potentially conflict with future fields. E.g., use a prefix for your region or company name. 
+
+## Naming conventions
+
+### Field based filters
+In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned.
+
+### Ranged filters
+
+### Recommended filter name list
+* should be in the repo
+
+ 
