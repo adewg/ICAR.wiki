@@ -1,5 +1,5 @@
 # ICAR Animal Data Exchange Working Group – Technical meeting 3 July 2020
-* In attendance: Andrew C, Anton H, Arjan L, Beate M-F, Craig V, Erwin S, Kor O, Sven S, Thomas D, Thomas P.
+* In attendance: Andrew C, Anton H, Arjan L, Beate M-F, Craig V, Erwin S, Marvin R, Kor O, Sven S, Thomas D, Thomas P.
 
 ## Agenda:
 1. Location in the Animal Core object
