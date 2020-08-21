@@ -42,7 +42,7 @@ In some cases, there is no direct field which can be used to implement a filter.
 
 ## Synchronization filters
 
-A client may need to synchronise its state with a server. For that it can be necessary to track changes from a specific source from a specific point in time. As such, filters like 'modifiedFrom' and 'source' are RECOMMENDED. 
+A client may need to synchronise its state with a server. For that it can be necessary to track changes from a specific source from a specific point in time. As such, filters like 'metaModifiedFrom' and 'metaSource' are RECOMMENDED. 
 
 ## Recommended filter name list
 We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management. For now, I've collected some of the proposed filters here:
@@ -51,7 +51,13 @@ We expect the filter list to grow based on use cases. As such, to be able to tra
 
 | Resource  | Filter  | Description  |
 |---|---|---|
-| _common_  |  animalId + animalScheme | select a specific animal  |
+| _meta_         |  metaSource | select a specific source|
+|                |  metaModifiedFrom & metaModifiedTo | select a range for the modified timestamp |
+|                |  metaCreatedFrom & metaCreatedTo | select a range for the modified timestamp |
+|                |  metaCreator | select a range for the modified timestamp |
+|                |  metaValidFrom & metaValidTo | select a range in which the record is valid |
+| _common_       |  animalId + animalScheme | select a specific animal  |
+|                |  locationId + locationScheme | select a specific location  |
 | milking-visits | milkingStartingDateTimeFrom | range filter based on the milking start time |
 |                | milkingStartingDateTimeTo |range filter based on the milking start time |
 |                | milkingVisitDurationValueFrom & milkingVisitDurationUnitCodeFrom| range filter based on the milking visit duration |
