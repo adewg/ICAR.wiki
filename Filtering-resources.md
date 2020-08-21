@@ -53,8 +53,8 @@ We expect the filter list to grow based on use cases. As such, to be able to tra
 |---|---|---|
 | _meta_         |  metaSource | select a specific source|
 |                |  metaModifiedFrom & metaModifiedTo | select a range for the modified timestamp |
-|                |  metaCreatedFrom & metaCreatedTo | select a range for the modified timestamp |
-|                |  metaCreator | select a range for the modified timestamp |
+|                |  metaCreatedFrom & metaCreatedTo | select a range for the created timestamp |
+|                |  metaCreator | select the creator of the record |
 |                |  metaValidFrom & metaValidTo | select a range in which the record is valid |
 | _common_       |  animalId + animalScheme | select a specific animal  |
 |                |  locationId + locationScheme | select a specific location  |
