@@ -23,20 +23,43 @@ If your filter is not potentially standardisable, then make sure that the name y
 
 ## Naming conventions
 
-### Field based filters
+## Field based filters
 In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned.
 
-In other cases, you may need to be able to filter on a range. For example, all animals born in a specific period. Here, we can again use the field name (`birthDate`) and use a suffix indicating the beginning and/or ending of the period. `birthDateFrom=2020-01-01` and `birthDateTo=2020-02-01` should give you all animals born in January 2020.
+In other cases, you may need to be able to filter on a range. For example, all animals born in a specific period. Here, we can again use the field name (`birthDate`) and use a suffix indicating the beginning and/or ending of the period. `birthDateFrom=2020-01-01` and `birthDateTo=2020-02-01` should give you all animals born in January 2020. Note that the `From` is inclusive and the `To` is exclusive (an other way look at this is to expand the birthDate to a timestamp, filling out the time part with `00:00:00`). 
 
-### Specialized filters
+## Composite fields
+Fields like the animal id are composite fields: they are composed of an id and a scheme that allows us to support different regions and countries: `"animal": { "id": "NL 877034232", "scheme": "nl-v1" }`. To create a filter for this, we simply concatenate the subfields and create two parameters: `animalId="NL 877034232"` and `animalScheme="nl-v1"`. As both parameters work as an AND operation (see above), this will select precisely the animal within the dutch numbering scheme. It is not recommended to allow just one of these parameters to be used without the other: while selecting all animals with any dutch id is fine (although a very unlikely use case), selecting animals only on their id is ambiguous.
+
+Similarly this happens with fields with units. For example, a milking visit duration is specified as: `"milkingVisitDuration": { "value": 349, "unitCode": "SEC" }`. A range filter for this would be: `milkingVisitDurationValueFrom=60 & milkingVisitDurationUnitCodeFrom=SEC` to select all visits equal to or longer than a minute. The To/From postfix is appended to both the value and the unitCode field to keeps things generic.
+
+
+
+
+## Specialized filters
 
 In some cases, there is no direct field which can be used to implement a filter. For example, if you want to known which animals are available at a location at a specific point in time is _derived data_: you need to listen to all _arrivals_ and _departures_. If the server has implemented this using events, then even for the server it may not be trivial to answer. If the server does want to support a filter for this use case, the ADE standard will provide recommended names for them. 
 
-### Synchronization filters
+## Synchronization filters
 
 A client may need to synchronise its state with a server. For that it can be necessary to track changes from a specific source from a specific point in time. As such, filters like 'modifiedFrom' and 'source' are RECOMMENDED. 
 
-### Recommended filter name list
-We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management.
+## Recommended filter name list
+We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management. For now, I've collected some of the proposed filters here:
+
+## Field based filters
+
+| Resource  | Filter  | Description  |
+|---|---|---|
+| _common_  |  animalId + animalScheme | select a specific animal  |
+| milking-visits | milkingStartingDateTimeFrom | range filter based on the milking start time |
+|                | milkingStartingDateTimeTo |range filter based on the milking start time |
+|                | milkingVisitDurationValueFrom & milkingVisitDurationUnitCodeFrom| range filter based on the milking visit duration |
+|                | milkingVisitDurationValueTo & milkingVisitDurationUnitCodeTo |range filter based on the milking visit duration |
+|                | milkingDurationValueFrom & milkingDurationUnitCodeFrom | range filter based on the milking duration |
+|                | milkingDurationValueTo & milkingDurationUnitCodeTo  |range filter based on the milking duration |
+|                | milkingType | filters on milking type|
+|                | ... | |
+|                | quarterMilkingsIcarQuarterId | filters on milking visits that have a recording for a specific quarter|
 
  
