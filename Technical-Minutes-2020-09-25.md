@@ -2,10 +2,11 @@
 * In attendance: Andrew C, Craig V, Erwin S, Graham M, Kor O, Thomas D, Thomas P.
 
 ## Agenda:
-1. Health Status - to include in ADE 1.1 or not?
-2. Completing v 1.1 release
-3. Role of the Technical group and the ADE working group
-4. URL changes for 1.2
+1. Feed Intake API
+2. Semantics of POST Method
+3. Release of ADE 1.1
+4. RDF Description of the core data model
+5. Collaboration with the EU Demeter project
 
 ## 1. Feed Intake API ([#93](https://github.com/adewg/ICAR/issues/93))
 Erwin and Kor have been working on this.
@@ -88,7 +89,7 @@ Graham asked if there was also a semantic RDF-based version of the data model as
 * Suggested looking at the Wiki with a "class hierarchy", types, resources, and resource collections.
 * We had decided to work in JSON because we were skilled in this rather than RDF, would welcome RDF assistance.
 
-## Collaboration with DEMETER EU project
+## 5. Collaboration with DEMETER EU project
 * Graham offered to set up a meeting or shared discussion with the [Demeter EU](https://h2020-demeter.eu/)
 * Would be interesting to see how our APIs could plug in.
 
