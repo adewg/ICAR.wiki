@@ -23,6 +23,7 @@ The ADE standards are intended to be used in a wide variety of industry applicat
 3. Making the API specification able to be navigated or predicted by specification of the URL path, and/or by linking.
 
 You should read our full [[design principles | Design Principles]] in order to understand how to use and contribute to the standard.
+Also, read more on how we use branches and versions on https://github.com/adewg/ICAR/wiki/Versioning,-releases-and-branches.
 
 ## Understanding the Data Model
 The data model attempts to represent real world entities, such as animals, and observations or activities that may occur on those entities. These entities are termed "resources".
