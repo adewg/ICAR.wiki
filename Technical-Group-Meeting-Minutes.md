@@ -4,6 +4,7 @@ Participants in the technical group are encouraged to have their organisations [
 
 The minutes of meetings, where possible, are recorded here.
 
+* [[23 October 2020 | Technical Minutes 2020 10 23]]
 * [[9 October 2020 | Technical Minutes 2020 10 09]]
 * [[25 September 2020 | Technical Minutes 2020 09 25]]
 * [[11 September 2020 | Technical Minutes 2020 09 11]]
