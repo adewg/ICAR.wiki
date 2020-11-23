@@ -34,14 +34,17 @@
 
 ## 4. Questions from Lars
 * 	A number of questions from Lars were handled during the meeting
-> 	Location scheme : to what exactly is it referring. Could it be a pen or a barn? In US because of large farms, most API’s are on pen level. Location, in the standard, is meant as the administrative number for a farm (assembly of pens and barns). We need something to identify a subset of  the location, like pen or barn.
- One could also use a scheme for the barns. It depends which way one sets it up. With the locations end point one could request all pens on a location. But you can’t see which pen is connected to a location, so maybe combined ids (location-barn) is a possibility, or add a field like parent-location
->  Animal ids : An official id is in a number of countres not available, therefore a farm anima lid is used. To harnative ve a unique id in those case the technical key in the system is used. Next to that alternative identifiers are provided. 
+### Location scheme 
+To what exactly is it referring. Could it be a pen or a barn? In US because of large farms, most API’s are on pen level. Location, in the standard, is meant as the administrative number for a farm (assembly of pens and barns). We need something to identify a subset of  the location, like pen or barn.
+One could also use a scheme for the barns. It depends which way one sets it up. With the locations end point one could request all pens on a location. But you can’t see which pen is connected to a location, so maybe combined ids (location-barn) is a possibility, or add a field like parent-location
+### Animal ids
+An official id is in a number of countres not available, therefore a farm anima lid is used. To harnative ve a unique id in those case the technical key in the system is used. Next to that alternative identifiers are provided. 
 Conclusion : Pick one scheme for the animal identifiers, use the animals endpoint to retrieve additional identifiers
 Next to that Lars would prefer a animal id object with only an identifier. where he can add more info about the animal. Possible solution, create such an animal object next to the identifier.
 Could be an option for 2.0
 Lars is putting an animal identity in each object (animal number, management tag, iso, …) for easy use
->  	Insemination : sire – shouldn’t it be a seperate object within the insemination resource, the same as done for straw and embryo. Advantage is that more info can be added. The sire info is duplicated in the straw. Straw is an independent resource
+### Insemination
+Sire – shouldn’t it be a seperate object within the insemination resource, the same as done for straw and embryo. Advantage is that more info can be added. The sire info is duplicated in the straw. Straw is an independent resource
 Additional info about the sire – if needed – can be retrieved by the uri. 
 Why do we have a sire reference and not a straw reference - changing this would be a breaking change.
 If Lars has good ideas about this, he can start an issue.
