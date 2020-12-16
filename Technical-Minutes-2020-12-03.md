@@ -42,7 +42,7 @@ A key enabler for distributed data sharing is how identity is managed and synchr
 * Receiving systems might need to allocate their own internal "database Ids" (or whatever), but as long as they still stored and shared the source system UUID this could still be the unique identifier for the event.
 * We could provide for event IDs to use a scheme+value approach (rather than just Event ID). This would make namespaces explicit. A "UUID" scheme would support UUID allocations.
 * We could allow for events to have *alternativeIdentifiers[]* (array of schemes and IDs) just as animals and locations do.
-* We also have an *@ID* for every *icarResource* that provides a reference you can use to access that resource in the serving system (as opposed to the original device that allocated the device). 
+* We also have an *@self* for every *icarResource* that provides a reference you can use to access that resource in the serving system (as opposed to the original device that allocated the device). 
 * In theory an event would never need to modified and hence could be referenced through data rather than a unique ID. However, events recorded by humans may need to be edited, some may have sub-events or related data, and some may need to be referenced (for instance, referencing a movement, or referencing a diagnosis from a treatment).
 
 ## 4. Agenda for next meeting
