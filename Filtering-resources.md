@@ -1,7 +1,7 @@
 Work in progress: This page is not official (yet) and needs to be reviewed. 
 ***
 
-## Context
+# Context
 Many use cases only need a specific subset of a resource. For example, when querying the `animals` endpoint in the registration API, you may be interested in only the _alive_ animals, the ones that were on the farm in a specific period, or maybe the ones that require attention. 
 Some filters are quite common, others are very use-case specific. Selecting on a date range is very common. Not all filters are as easy to implement. For example: the 'requires attention' filter may be easy to implement for servers that work closely with a farmer and have task-lists etc implemented, but not so much for basic registration systems. 
 
@@ -9,11 +9,8 @@ Providing proper filters on an endpoint may reduce the load on the server (since
 
 (As a side note: discovery of which filters are available for a data source is a topic we are investigating.)
 
-TODO:
-* fuzzy matching?
-* relation with paging / name clash with paging parameters
 
-## ICAR ADE standard
+# ICAR ADE standard
 
 The ADE standard thus states:
 * a server MAY implement any filter it deems relevant for an endpoint
@@ -25,7 +22,7 @@ When no naming convention exists for a filter, a server can choose its own name,
 Consider if your filter is potentially standardisable. If other regions or vendors may require something similar, define it in such a way that it may become part of the standard at one time. By doing this, no technical changes may be required by the time a new version comes out which includes this filter.
 If your filter is not potentially standardisable, then make sure that the name you choose does not potentially conflict with future fields. E.g., use a prefix for your region or company name. (See also [Backward and forward compatibility](https://github.com/adewg/ICAR/wiki/Implementing-a-service) ).
 
-## Naming conventions
+# Naming conventions
 
 ## Field based filters
 In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned. If the same field is specified more than once, e.g. `specie=Cow` and `specie=Buffalo`, this is interpreted as an OR (for that field). The field name is assumed to be located directly beneath the `member` field (the wrapper object found in most messages). If the field is nested deeper, the parent fields should be included in the filter, concatenated with a ".". E.g., for the `treatment-programs` endpoint, you could specify a filter `diagnoses.name`.
@@ -46,7 +43,11 @@ In some cases, there is no direct field which can be used to implement a filter.
 
 A client may need to synchronise its state with a server. For that it can be necessary to track changes from a specific source from a specific point in time. As such, filters like 'meta.modified.from' and 'meta.source' are RECOMMENDED. 
 
-## Recommended filter name list
+## Fuzzy matching filters
+
+There may be use cases for fuzzy matching on e.g. descriptions or names (e.g., "all animal id's that start with an 'N'"). We could consider adding a suffix for these use cases (e.g. animal.name.match). As of this point, we do not have enough hard use cases to make a recommendation for this. Following our design principles, we leave fuzzy matching out of the specification for now until we have a need for it.
+
+# Recommended filter name list
 We expect the filter list to grow based on use cases. As such, to be able to track changes and have a proper review process, we should have markdown file in git's version management. For now, I've collected some of the proposed filters here:
 
 ## Field based filters
@@ -70,6 +71,10 @@ We expect the filter list to grow based on use cases. As such, to be able to tra
 |                | ... | |
 |                | quarterMilkings.icarQuarterId | filters on milking visits that have a recording for a specific quarter|
 
+# Related topics
+
+## Pagination
+In our collections definition, we allow for pagination based on JSON-LD. Typically, the pagination is driven by the server: previous/next pages are determined by URI's as provided in the `view` object in the message. Optionally, a client could steer the pagination by providing query parameters. Typically, these query parameters are named similar to the fields in the `view` object (e.g. `page=2`). We do not anticipate a naming clash for these query parameters but we will have to be careful if we introduce fields in the actual payload that are similar to those in the view object. 
  
 ## Other considered options
 
