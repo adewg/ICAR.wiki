@@ -23,3 +23,13 @@ When designing a resource or message, the working group considers:
 * In developing the standard we expect to recommend standard endpoint names and standard query parameters (services may implement additional query parameters).
 * Avoid output-parameters that steer what the end-point should produce. Prefer specialised endpoints if special functionality is required.
 
+## Dealing with time
+
+In numerous messages, the notion of time and timestamps pop up. Within the ICAR ADE standard the following design principles have been decided on:
+* all timestamps are in ISO 8601 format ("2020-10-25T09:00Z")
+* we strongly recommend to only use the 'Z' (Zulu, UTC) time offset. 
+
+To convert a timestamp to a local datetime, it is recommended to work with timezones. The standard will provide an API to retrieve the timezone for a specific location, but other timezones could be configured locally.
+* timezones are based on the ICANN tz database ([Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)) 
+
+Providing other offsets (e.g. "2020-10-25T09:00+01:00"), while semantically the same as the Zulu offset, offer no real benefits and as such are discouraged. 
