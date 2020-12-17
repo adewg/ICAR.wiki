@@ -9,6 +9,13 @@ Providing proper filters on an endpoint may reduce the load on the server (since
 
 (As a side note: discovery of which filters are available for a data source is a topic we are investigating.)
 
+TODO:
+* why not consider odata
+* change to .-form
+* fuzzy matching?
+* object pattern matching as an alternative POST to ../search?
+* relation with paging / name clash with paging parameters
+
 ## ICAR ADE standard
 
 The ADE standard thus states:
@@ -24,7 +31,7 @@ If your filter is not potentially standardisable, then make sure that the name y
 ## Naming conventions
 
 ## Field based filters
-In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned.
+In many cases, a filter parameter relates to a specific field in the message. In those cases, simply name the filter the same as the field name. For example, using the `animals` endpoint again: expected filters can be `gender=Female` or `specie=Buffalo`. This would filter all animals based on those constraints. Note that these act as an AND operation: if both the `gender` and `specie` filter are specified, only female buffalo's will be returned. If the same field is specified more than once, e.g. `specie=Cow` and `specie=Buffalo`, this is interpreted as an OR (for that field). 
 
 In other cases, you may need to be able to filter on a range. For example, all animals born in a specific period. Here, we can again use the field name (`birthDate`) and use a suffix indicating the beginning and/or ending of the period. `birthDateFrom=2020-01-01` and `birthDateTo=2020-02-01` should give you all animals born in January 2020. Note that the `From` is inclusive and the `To` is exclusive (an other way look at this is to expand the birthDate to a timestamp, filling out the time part with `00:00:00`). 
 
