@@ -13,6 +13,8 @@ Using schemes gives us the following advantages:
 * Prevent requests against sources that do not support a scheme (e.g. sending an identifier with a local France company scheme to the Dutch governmental organization)
 * Reuse of existing standards
 
+On this page we invite everybody that is using ICAR ADE to add schemes that are relevant for their country or organisation. 
+
 ## Principles
 
 ICAR ADE does not restrict the use of a scheme, anybody is free to add their own scheme. However, when adding a new scheme, take the following principles into account:
