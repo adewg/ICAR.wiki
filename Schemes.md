@@ -49,7 +49,6 @@ In the Netherlands, a similar list of identifier schemes are managed by [AgroCon
 | nl.brs  | bedrijfs registratienummer | | Used in the Netherlands, used by RVO (also known as "mestnummer" | |
 | be.pen  | Productie-eenheidsnummer   |   | Issued by Agentschap voor Landbouw en Visserij (ALV) | |
 | org.gs1.gln | global location number GS1 | | Global location numbers as registered by GS1 | |
-
 | au.gov.ag.pic | PIC | NA477352 | Australian farm property identifier code. Issued by each State's department of agriculture. |
 
 ## Milk tank id's
