@@ -24,6 +24,16 @@ When designing a resource or message, the working group considers:
 * In developing the standard we expect to recommend standard endpoint names and standard query parameters (services may implement additional query parameters). See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
 * Avoid output-parameters that steer what the end-point should produce. Prefer specialised endpoints if special functionality is required.
 
+## Dealing with id's
+
+**todo** add the notes from [Issue 153](https://github.com/adewg/ICAR/issues/153) here
+
+## Dealing with multiple standards in different countries, devices or software
+
+When defining id's or enum's, often there are multiple existing standards to choose from. Rather than adding our own standard to the list, we prefer to absorb existing standards. For that, we adopt a `scheme`+`value` or `scheme`+`id` strategy where the scheme points to an existing standard, and the value or id to defined value within that standard. For example, to indicate a specific location or farm in the Netherlands, we may use the Dutch `ubn` scheme: `location-scheme=nl.ubn&location-id=12345`. 
+
+For more information on this, see [Schemes](https://github.com/adewg/ICAR/wiki/Schemes).
+
 ## Dealing with time
 
 In numerous messages, the notion of time and timestamps pop up. Within the ICAR ADE standard the following design principles have been decided on:
