@@ -55,7 +55,7 @@ We expect the filter list to grow based on use cases. As such, to be able to tra
 | Resource  | Filter  | Description  |
 |---|---|---|
 | _meta_         |  meta-source | select a specific source|
-|                |  meta-modified-from & meta-modified.to | select a range for the modified timestamp |
+|                |  meta-modified-from & meta-modified-to | select a range for the modified timestamp |
 |                |  meta-created-from & meta-created-to | select a range for the created timestamp |
 |                |  meta-creator | select the creator of the record |
 |                |  meta-validFrom & meta-validTo | select a range in which the record is valid |
