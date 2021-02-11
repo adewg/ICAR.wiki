@@ -20,8 +20,6 @@ Each event message has _modified_ and _source_ fields. The _modified_ field is a
 
 There is a scenario that we do not cover in this specification: in case a device with a local clock has drifted too much, an operator may decide to reset its clock either forward or backward. If it is reset backward in time, clients may miss data recorded in that correction period. In case of such a hard reset, clients should be prepared to recapture a larger period in time. How to detect this is out of the scope of the spec and assumed a manual proces, similar to reparations needed with hardware failure or other kinds of data loss. In this scenario, the client should be able to rely on the ‘eventId’ being unique for the ’source’. 
 
-The url scheme should thus allow to query for `meta-modified-from=x` and `meta-source=y`. 
-
-See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
+The url scheme should thus allow to query for `meta-modified-from=x` and `meta-source=y`. See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
 
 The WG also discussed future extensions: if messages (or rather, devices) are defined for which relying on a monotonically increasing datetime ('modified') cannot be implemented, the standard could define a tolerance period for those messages (e.g. it cannot go back in time more than 24hrs), or the standard could be extended with specific synchronization fields (for example, a specialized Sync group with sourceId and syncOffset allowing other synchronization methods). This will be considered when these messages or devices present itself with a use case. 
