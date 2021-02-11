@@ -1,5 +1,3 @@
-Work in progress: This page is not official (yet) and needs to be reviewed. 
-***
 
 # Context
 Many use cases only need a specific subset of a resource. For example, when querying the `animals` endpoint in the registration API, you may be interested in only the _alive_ animals, the ones that were on the farm in a specific period, or maybe the ones that require attention. 
