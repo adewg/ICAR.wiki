@@ -17,10 +17,11 @@ When designing a resource or message, the working group considers:
 * Optimise for 80% of the use cases, and allow extension. Implementers may add additional, non-mandatory fields to their implementations, and also propose these for future inclusion in the standard.
 
 ## URL or Endpoint Design
+* The transport of messages is a separate recommended layer in the specs; the defined messages can be transported by any means. We do however specify a recommended URL scheme for REST end-points since we expect that that will be the most used transportation mechanism.
 * There should be clear endpoints that combine a verb with the resource - for instance an endpoint to GET a resource, or to get a list of resources.
 * This allows service implementations to allow specific access to only the data authorised for the use case.
 * Allow service implementers to decide which endpoints are implemented and which are not implemented.
-* In developing the standard we expect to recommend standard endpoint names and standard query parameters (services may implement additional query parameters).
+* In developing the standard we expect to recommend standard endpoint names and standard query parameters (services may implement additional query parameters). See [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) for more details.
 * Avoid output-parameters that steer what the end-point should produce. Prefer specialised endpoints if special functionality is required.
 
 ## Dealing with time
@@ -33,3 +34,26 @@ To convert a timestamp to a local datetime, it is recommended to work with timez
 * timezones are based on the ICANN tz database ([Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)) 
 
 Providing other offsets (e.g. "2020-10-25T09:00+01:00"), while semantically the same as the Zulu offset, offer no real benefits and as such are discouraged. 
+
+# Style Guidelines
+We have defined some style guides which help make the standard more predictable. The following style guides define the syntax of messages, of our recommended url scheme. We also have some style guides on the source of the standard.
+
+## Messages
+* field names are denoted as **camelCase**. E.g. `id`, `pageSize`, ...
+* enum values preferably point to an existing defined standard. If there is none, enum values are denoted as **PascalCase**. E.g. the enum `traitScored` can be: `Angularity`, `BackLength`, ...
+* values that consist of more than one field (e.g. `scheme` + `id`) are always grouped together in a new object type (e.g. `"location": {"id": "...","scheme": "..."}`.
+
+## URL Scheme
+* end-points have a `location` in the URL scheme to set a base scope for the message
+* resources are denoted as **kebab-case** 
+* resources are plural if they return a collection
+* filter parameters as denoted as **kebab-case** as described in [Filtering resources](https://github.com/adewg/ICAR/wiki/Filtering-resources) 
+
+## Source layout
+* the message definitions are split up in small files so that we can track individual changes to a specific message.
+* `resources` are messages that are directly retrievable via an endpoint. They may make use of other `resources`, `types` or `enums`.
+* `types` are small objects that are not retrievable by themselves. They form a complex object that can be used by `resources`.
+* `enums` are string objects with a limited set of values, that are not retrievable by themselves and can be used by `resources`. 
+* `collections` define a set of `resources`.
+* in `examples`, some example messages can be found.
+* in `'url-schemes`, the recommended url schemes can be found.
