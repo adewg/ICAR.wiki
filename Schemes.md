@@ -1,32 +1,43 @@
-# Identification Schemes
+# Identification and Enum Schemes
 The ICAR ADE endpoints and messages need to be able to identify objects in many different countries. Because each country or even company may have its own identifiers there is no guarantee that an identifier will be unique. Since there are many different object and different schemes for each object, schemes are used to be able to use them concurrently and guarantee uniqueness.
+The same goes for enumerated values: again, many standards may already exist and instead of adding our own to the list, we prefer to absorb existing standards.
 
-Using identification schemes gives us the following advantages:
+An identification scheme thus points to an existing organisation that hands out identifiers; those identifiers are unique within that organisation and optionally may have some syntax checks.
+
+An enum scheme points to an existing standard that defines a list of values with proper definitions. 
+
+Using schemes gives us the following advantages:
 * Making identifiers unique across different countries
 * Describing the type of identifier, giving more information about it
 * Describe how an identifier can be validated (if possible)
 * Prevent requests against sources that do not support a scheme (e.g. sending an identifier with a local France company scheme to the Dutch governmental organization)
+* Reuse of existing standards
 
-# Principles
+## Principles
 
-When do we decide to introduce (publish) a scheme? There are a few criteria to check:
+ICAR ADE does not restrict the use of a scheme, anybody is free to add their own scheme. However, when adding a new scheme, take the following principles into account:
 
 * it has to be a well known identifier (within that sector or region), used by multiple parties to exchange data;
 * it has to be unique across all parties using that identifier;
-* it has to have a limited set of authoritive source or sources for those identifiers;
+* it has to have a limited set of authoritative source or sources for those identifiers;
 * the identifier has to be relatable to a legal entity (who "owns" the asset). 
 
-The registry below is INFORMATIVE (other schemes can be used), but helps establish well-known identifiers.
+Other than that: the registry below is INFORMATIVE (other schemes can be used), but helps establish well-known identifiers.
  
-# Identifier Format
+## Scheme Name Format
 We prefer that schemes are human readable even when URL-encoded. This means we prefer that schemes do not contain : or / or other special characters. We recommend the [Reverse Domain Name](https://en.wikipedia.org/wiki/Reverse_domain_name_notation) notation used by Java and Android packages, because it will tend to naturally group schemes from the same organisation or country. For example, "org.icar.id".
+
+## Id or Value Format
+For identification schemes, the identifier format is defined by the authoritative organisation. Syntax checks may be defined. For enum values, the same applies: the list is defined by the standard the scheme refers to.
+As such, within ICAR ADE, we consider `id` and `value` fields to be of type `string` and place no further restrictions on it.
+
 
 # Relation with other standards
 
 ## Netherlands - AgroConnect
 In the Netherlands, a similar list of identifier schemes are managed by [AgroConnect](https://www.agroconnect.nl/). Codelist CL709 describes a compatible list.
 
-# Schemes
+# Identifier Schemes
 
 ## Farms / locations
 
@@ -67,6 +78,9 @@ These schemes point to a legal entity. One that can be authenticated and is auth
 |---|---|---|---|---|
 | nl.kvk | Chamber of commerce number (Kamer van Koophandel nummer) |64039641 | Used in the Netherlands. Issued by the 'Kamer van Koophandel', can be checked at e.g. [OpenKVK](www.openkvk.nl) | |
 | be.kbo | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
+
+
+# Enum types
 
 ## Feed types
 
