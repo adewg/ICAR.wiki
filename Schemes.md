@@ -49,7 +49,7 @@ In the Netherlands, a similar list of identifier schemes are managed by [AgroCon
 | de.vitFarmId  | farm id  | 96123456.001.001  |  Farm ID as issued by VIT. The first section correlates 1:1 with a eu-farm-id while the latter two sections specify the location in more detail. | |
 | nl.ubn  | uniek bedrijfsnummer  |   | Used in the Netherlands, used by the government (see [Uniek Bedrijfsnummer on wikipedia](https://nl.wikipedia.org/wiki/Uniek_Bedrijfsnummer). Note: this may be part of the eu-farm-id scheme?  | |
 | nl.brs  | bedrijfs registratienummer | | Used in the Netherlands, used by RVO (also known as "mestnummer" | |
-| be.pen  | Productie-eenheidsnummer   |   | Issued by Agentschap voor Landbouw en Visserij (ALV) | |
+| be.pen ? | Productie-eenheidsnummer   |   | Issued by Agentschap voor Landbouw en Visserij (ALV): domainname be.pen is not registered. Probably use something like be.fgov.alv? | |
 | org.gs1.gln | global location number GS1 | | Global location numbers as registered by GS1 | |
 | au.gov.ag.pic | PIC | NA477352 | Australian farm property identifier code. Issued by each State's department of agriculture. |
 
@@ -78,7 +78,7 @@ These schemes point to a legal entity. One that can be authenticated and is auth
 | id  | name  | example| region & issuing party  | RegEx |
 |---|---|---|---|---|
 | nl.kvk | Chamber of commerce number (Kamer van Koophandel nummer) |64039641 | Used in the Netherlands. Issued by the 'Kamer van Koophandel', can be checked at e.g. [OpenKVK](www.openkvk.nl) | |
-| be.kbo | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
+| be.fgov.kbo? | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
 
 
 # Enum types
