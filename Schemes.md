@@ -85,7 +85,7 @@ These schemes point to a legal entity. One that can be authenticated and is auth
 
 ## Feed types
 
-We recommend to use the org.fao scheme for identifying feed types.
+We recommend to use the org.fao.ruminants.feedtypes scheme for identifying feed types.
 
 FAO also has a list of "feed materials for ruminant species" (see http://www.fao.org/fileadmin/user_upload/gleam/docs/GLEAM_2.0_Model_description.pdf) table 3.2.
 There are 30 items:
@@ -134,15 +134,34 @@ Category concentrate
 
 ## Feed properties
 
-We recommend to use the org.icar scheme for identifying feed properties.
+We recommend to use the org.icar.feedproperties scheme for identifying feed properties.
 
 As ICAR we propose the following list of possible feed properties:
 
-| Analysis  | Material | Desciption | Units |
+| Analysis  | Material | Description | Units |
 |---|---|---| ---|
 | DM | Dry Matter | The part of food which would remain if all its water content was removed. | % (of feed) |
 | CP | Crude protein | Crude protein is the amount of protein of animal feed | % (of DM) |
 | CF | Crude fibre | crude fibre is the insoluble residue of an acid hydrolysis followed by an alkaline one. This residue contains true cellulose and insoluble lignin.| % (of DM) |
+| NDF| Neutral detergent fibre | NDF measures most of the structural components in plant cells (i.e. lignin, hemicellulose and cellulose), but not pectin. | % (of DM) |
+| LI | Lignin | Key structural materials in the support tissues of most plants.  | % (of DM) |
+| EE | Ether extract | The part of a complex organic material that is soluble in ether and consists chiefly of fats and fatty acids.| % (of DM) |
+| ASH| Ash | The powdery residue of matter that remains after burning. | % (of DM) |
+| ST | Starch | Most green plants store energy as starch.| % (of DM) |
+| TS| Total sugars | Sugar is the generic name for sweet-tasting, soluble carbohydrates. Sugars are found in the tissues of most plants.  | % (of DM) |
+| GE | Gross Energy| The gross energy (GE) in a food is defined as the total chemical energy measured from complete combustion of the food in a bomb calorimeter.  | MJ/kg DM |
+| DE | Digestable Energy | The amount of energy in the feed minus the amount of energy lost in the feces.| MJ/kg DM |
+| ME | Metabolisable Energy | The amount of energy in the feed minus the energy lost in the feces and urine.| MJ/kg DM |
+| CA | Calcium | essential minerals| g/kg DM |
+| P| Phosphorus| essential minerals| g/kg DM |
+| K| Potassium| essential minerals| g/kg DM |
+| NA| Sodium| essential minerals| g/kg DM |
+| MG| Magnesium| essential minerals| g/kg DM |
+| MN| Manganese| essential minerals| g/kg DM |
+| ZN | Zinc| essential minerals| g/kg DM |
+| CU | Copper| essential minerals| g/kg DM |
+| FE | Iron| essential minerals| g/kg DM |
+| AL | Aluminium| essential minerals| g/kg DM |
 
 ## Others
 
