@@ -26,7 +26,12 @@ When designing a resource or message, the working group considers:
 
 ## Dealing with id's
 
-**todo** add the notes from [Issue 153](https://github.com/adewg/ICAR/issues/153) here
+All resources have an `id`. The standard strongly recommends to use UUID's for this field. If that is not possible, the id scheme used should at least provide for unique ids for your system.
+
+Id's may originate from different systems somewhere in the chain. Systems may require their own ids to be used. To track a single event over multiple systems, the `source` and `sourceId` fields are introduced. If your system is the originating system (the first to record the event) you should populate these fields. The `sourceId` should be unique for your system (ideally a UUID), and the `source` should indicate a unique name for your system. Systems that pass along these events should keep and transfer these source values, even if they assign new ids to events or resources.
+
+We consider that eventually an alternativeIdentifiers[] array should be added to all resources (it is currently available for icarAnimalCoreResource) but we will wait until there is clear demand.
+
 
 ## Dealing with multiple standards in different countries, devices or software
 
