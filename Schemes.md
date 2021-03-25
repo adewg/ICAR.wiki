@@ -78,14 +78,15 @@ These schemes point to a legal entity. One that can be authenticated and is auth
 | id  | name  | example| region & issuing party  | RegEx |
 |---|---|---|---|---|
 | nl.kvk | Chamber of commerce number (Kamer van Koophandel nummer) |64039641 | Used in the Netherlands. Issued by the 'Kamer van Koophandel', can be checked at e.g. [OpenKVK](www.openkvk.nl) | |
-| be.fgov.kbo? | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
+| be.onn | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
+| eu.euid | European standard for registration id's | NLNHR.64039641 | https://e-justice.europa.eu/content_find_a_company-489-en.do?clang=en | concatenation of: `country + org + national registration number` |
 
 
 # Enum types
 
 ## Feed types
 
-We recommend to use the org.fao.ruminants.feedtypes scheme for identifying feed types.
+We recommend to use the org.fao.ruminants.feedtypes scheme for identifying feed types, and using the 'Material' name as enum value (ignoring the numerical id).
 
 FAO also has a list of "feed materials for ruminant species" (see http://www.fao.org/fileadmin/user_upload/gleam/docs/GLEAM_2.0_Model_description.pdf) table 3.2.
 There are 30 items:
