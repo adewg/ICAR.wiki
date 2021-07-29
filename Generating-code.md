@@ -22,3 +22,5 @@ This should give you a full Java project, including Maven and Gradle build scrip
 
 5. Tweak to your liking: the `-g java` option defines what you want to generate. See the listing in step 2 for the options. The `-i` url contains the branch name (in this case `ADE-1`), you can replace that with `Develop` for the latest features.
 
+
+Tip: see [Versioning, -releases and branches](https://github.com/adewg/ICAR/wiki/Versioning,-releases-and-branches) for finding out which version we test against.
