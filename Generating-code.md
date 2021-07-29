@@ -16,7 +16,7 @@ We assume here that you want to generate a client (consuming ICAR ADE api's) in 
 
 We assume here that you want the `ADE-1` branch.
 
-4. Run the generator: `java -jar openapi-generator-cli.jar generate -g java -i https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json`
+4. Run the generator: `java -jar openapi-generator-cli.jar generate -g java --library native -i https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json`
 
 This should give you a full Java project, including Maven and Gradle build scripts. Enjoy!
 
