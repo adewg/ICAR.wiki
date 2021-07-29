@@ -7,7 +7,7 @@ For more general information on ICAR and this standard, see [About ICAR and the 
 The standard consists of JSON-schema definitions defining the messages and an accompanying (recommended) URL scheme. The messages can be transported via many channels and thus can be used by themselves. We also provide a recommended URL scheme which allows REST-style access to these messages. 
 
 Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor.  Most developers should be familiar with REST and JSON files. To simply view the standard, you can open the [exampleUrlScheme.json](https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json) file in your favorite OpenAPI Specification editor. 
-For example, open it in the popular [Swagger Editor](http://editor.swagger.io/?url=https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json).  
+For example, open it in the popular [Swagger Editor](http://editor.swagger.io/?url=https://raw.githubusercontent.com/adewg/ICAR/ADE-1/url-schemes/exampleUrlScheme.json). For a quick guide on getting started with code generation, see [Generating code](https://github.com/adewg/ICAR/wiki/Generating-code).
 
 
 ## Backward and forward compatibility
