@@ -7,3 +7,18 @@ Our default branch always points to the latest major version, currently `ADE-1`.
 
 New work, as proposed via the [issue tracker](https://github.com/adewg/ICAR/issues) will be added via pull requests to the `Develop` branch. When the work is deemed sufficiently stable and significant enough in scope, a new release is proposed in the workgroup. If it is decided to create a new release, the Develop branch is merged back into the current major version branch (`ADE-1`) and the version is tagged. 
 
+## How to do a release
+
+### Testing for a release
+
+_This is work in progress, just some raw notes_
+
+To test for the Java client generation, I use the following command lines to see if it compiles:
+* `java -jar ~/local/openapi-generator-cli-4.3.1.jar generate -g java --library native -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
+* `java -jar ~/local/openapi-generator-cli-5.2.0.jar generate -g java --library native -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
+
+To test for the Java server, I use the following:
+* `java -jar ~/local/openapi-generator-cli-4.3.1.jar generate -g jaxrs-resteasy -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
+* `java -jar ~/local/openapi-generator-cli-5.2.0.jar generate -g jaxrs-resteasy -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
+
+
