@@ -3,6 +3,8 @@ The respository you are viewing is created and maintained by the Animal Data Exc
 
 [[Learn about ICAR and the Animal Data Exchange Working Group | About ICAR and ADE]]
 
+# Technical Working Group Minutes
+The working group meets every two weeks (mostly) using Teams or Zoom.
 The minutes of the technical group are [[available on this Wiki|Technical-Group-Meeting-Minutes]].
 
 # Using the ADE Standards
