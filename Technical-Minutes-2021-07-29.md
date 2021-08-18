@@ -16,7 +16,7 @@ A correction was made to a typo in Nutrition in *ReasonType*.
 There was some discussion on who could approve the pull request.  Andrew C will arrange write access for Andreas S.  Andrew C will make a note in the Wiki on who has write access.
 **Assigned to Arjan L to review**
 
-## 2. Add "PregnantMultipleFoetus" in the icarAnimalReproductionStatusType ([#223](https://github.com/adewg/ICAR/issues/223)
+## 2. Add "PregnantMultipleFoetus" in the icarAnimalReproductionStatusType ([#223](https://github.com/adewg/ICAR/issues/223))
 There was some discussion about whether there was any value in trying to represent the number of foetuses in **icarAnimalCoreResource**'s *reproductionStatus*. 
 We have not yet added the PregnantMultipleFoetus value to the enumeration in the icarAnimalReproductionStatusType.  **Assigned to Andrew C**
 
@@ -24,7 +24,7 @@ We have not yet added the PregnantMultipleFoetus value to the enumeration in the
 Erwin S has done a pull request but it needs to be tidied up. **Assigned to Erwin S**
 
 
-## 4. Milking Statistics ([#218](https://github.com/adewg/ICAR/issues/218)
+## 4. Milking Statistics ([#218](https://github.com/adewg/ICAR/issues/218))
 Andreas S has addressed Milking Statistics in pull request [#225](https://github.com/adewg/ICAR/issues/225) but which is not linked to [#218](https://github.com/adewg/ICAR/issues/218).  The pull request has been approved and so this can be marked as closed.
 
 ## 5. New values for production purposes ([#215](https://github.com/adewg/ICAR/issues/215))
