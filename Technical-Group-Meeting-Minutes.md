@@ -7,6 +7,7 @@ The minutes of meetings, where possible, are recorded here.
 * [[12 August 2021 | Technical Minutes 2021 08 12]]
 * [[29 July 2021 | Technical Minutes 2021 07 29]]
 * [[15 July 2021 | Technical Minutes 2021 07 15]]
+* [[01 July 2021 | Technical Minutes 2021 07 01]]
 * [[06 May 2021 | Technical Minutes 2021 05 06]]
 * [[22 April 2021 |Technical Minutes 2021 04 22]] 
 * [[08 April 2021 |Technical Minutes 2021 04 08]] 
