@@ -29,7 +29,17 @@ The following resources are "events" which represent observations or actions rec
 | | icarReproPregnancyCheckEventResource | Records a pregnancy test result. |
 | **Performance** | icarConformationScoreEventResource | Records numeric conformation scores in one of the recognised categories. |
 | | icarWeightEventResource | Records the live weight of an animal. |
+| **Group Management** | icarAnimalSetJoinEventResource | Records an animal joining or being allocated to an animal set. |
+| | icarAnimalSetLeaveEventResource | Records an animal leaving or being removed from an animal set. |
+| **Health** | icarDiagnosisEventResource | Records an animal being diagnosed with a disease or issue. |
+| | icarTreatmentEventResource | Records an individual health treatment (medicine and/or procedure) for an animal. |
+| | icarTreatmentProgramEventResource | Records a programme of treatments (medicine or procedure) for an animal. This may be specified as a course summary or an array of individual treatment events. |
 
 ## Summary or Calculated Resources
-| icarLactationResource | Provides aggregated data about a lactation of a milking animal (based on milking visits and other observations. |
-| icarTestDayResource | Provides data about a herd test day. |
+The following resources represent calculated or aggregated data for animals. These are not physical objects or events, per se.
+| Resource Name | Description |
+| ------------- | ----------- |
+| icarGestationResource | Provides derived or calculated data about a gestation (pregnancy) of an animal (based on reproductive events). |
+| icarLactationResource | Provides aggregated data about a lactation of a milking animal (based on milking visits and other observations). |
+| icarTestDayResource | Provides animal data about a herd testing day. |
+| icarBreedingValueResource | Provides information about breeding values (statistical predictions of progeny performance) calculated for an animal. |
