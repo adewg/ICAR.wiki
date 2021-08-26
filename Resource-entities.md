@@ -6,7 +6,10 @@ The following resource entities are defined in the ADE standard. These are desig
 | icarAnimalCoreResouce | Describes an animal with its identity, characteristics, and pedigree. |
 | icarAnimalSetResource | Defines a set of animals (a group, mob, or other categorisation). |
 | icarDeviceResource | Describes a device used to observe or interact with animals |
+| icarFeedResource | Defines a livestock feed. |
+| icarFeedStorage | Defines a feed storage location. |
 | icarMedicineResource | Provides information about a medicine. |
+| icarRationResource | Defines a ration made of multiple feeds. |
 | icarReproEmbryoResource | Describes an embryo - used in reproduction events. |
 | icarReproSemenStrawResource | Describes a semen straw - used in reproduction events. |
 
@@ -34,12 +37,16 @@ The following resources are "events" which represent observations or actions rec
 | **Health** | icarDiagnosisEventResource | Records an animal being diagnosed with a disease or issue. |
 | | icarTreatmentEventResource | Records an individual health treatment (medicine and/or procedure) for an animal. |
 | | icarTreatmentProgramEventResource | Records a programme of treatments (medicine or procedure) for an animal. This may be specified as a course summary or an array of individual treatment events. |
+| **Feeding** | icarFeedIntakeEventResource | Records feeding or feed intake of individual animals. |
 
 ## Summary or Calculated Resources
 The following resources represent calculated or aggregated data for animals. These are not physical objects or events, per se.
-| Resource Name | Description |
-| ------------- | ----------- |
-| icarGestationResource | Provides derived or calculated data about a gestation (pregnancy) of an animal (based on reproductive events). |
-| icarLactationResource | Provides aggregated data about a lactation of a milking animal (based on milking visits and other observations). |
-| icarTestDayResource | Provides animal data about a herd testing day. |
-| icarBreedingValueResource | Provides information about breeding values (statistical predictions of progeny performance) calculated for an animal. |
+| Category | Event Resource Name | Description |
+| -------- | ------------------- | ----------- |
+| **Reproduction** | icarGestationResource | Provides derived or calculated data about a gestation (pregnancy) of an animal (based on reproductive events). |
+| **Milking** | icarLactationResource | Provides aggregated data about a lactation of a milking animal (based on milking visits and other observations). |
+| | icarTestDayResource | Provides animal data about a herd testing day. |
+| | icarDailyMilkingAveragesResource | Provides average milking performance data. |
+| **Performance** | icarBreedingValueResource | Provides information about breeding values (statistical predictions of progeny performance) calculated for an animal. |
+| **Feeding** | icarFeedRecommendationResource | Provides per-animal feed recommendations. |
+| | icarFeedReportResource | Provides per-animal feed intake summaries. [See also how this might interact with animal sets](https://github.com/adewg/ICAR/wiki/Feed-Reporting.) |
