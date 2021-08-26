@@ -3,7 +3,7 @@ The following resource entities are defined in the ADE standard. These are desig
 ## Operating Resources
 | Resource Name | Description |
 | ------------- | ----------- |
-| icarAnimalCoreResouce | Describes an animal with its identity, characteristics, and pedigree. |
+| icarAnimalCoreResource | Describes an animal with its identity, characteristics, and pedigree. |
 | icarAnimalSetResource | Defines a set of animals (a group, mob, or other categorisation). |
 | icarDeviceResource | Describes a device used to observe or interact with animals |
 | icarFeedResource | Defines a livestock feed. |
