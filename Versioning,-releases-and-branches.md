@@ -21,4 +21,23 @@ To test for the Java server, I use the following:
 * `java -jar ~/local/openapi-generator-cli-4.3.1.jar generate -g jaxrs-resteasy -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
 * `java -jar ~/local/openapi-generator-cli-5.2.0.jar generate -g jaxrs-resteasy -i https://raw.githubusercontent.com/adewg/ICAR/Develop/url-schemes/exampleUrlScheme.json && mvn package`
 
+### Generating release notes
+_These notes are derived from issue [#99](https://github.com/adewg/ICAR/issues/99)_
+
+We can use a Release Note generation tool (for example [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator)). It is important to have all changes and related issues been marked into PR/commits (refer to [guide](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)).
+
+Steps
+- `gem install github_changelog_generator`
+- create a github token ([github generator token](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token))
+-- you only need "repo" scope for private repositories
+
+- merge the pull requests that need to go into the release
+- go to https://github.com/adewg/ICAR/releases 
+- create a 'release' and name it according to the semantic versioning scheme: e.g. v1.0.1
+- Add a simple description, since the details will be in the changelog
+- run `github_changelog_generator -u adewg -p ICAR --token <token>`
+- copy the generated `CHANGELOG.md` to your repo and push it to Develop
+- create a pull request for `ADE-1`
+
+
 
