@@ -7,7 +7,7 @@ The following resource entities are defined in the ADE standard. These are desig
 | icarAnimalSetResource | Defines a set of animals (a group, mob, or other categorisation). |
 | icarDeviceResource | Describes a device used to observe or interact with animals |
 | icarFeedResource | Defines a livestock feed. |
-| icarFeedStorage | Defines a feed storage location. |
+| icarFeedStorageResource | Defines a feed storage location. |
 | icarLocationResource | Allows listing of locations on the server to which the user/client has access. |
 | icarMedicineResource | Provides information about a medicine. |
 | icarRationResource | Defines a ration made of multiple feeds. |
