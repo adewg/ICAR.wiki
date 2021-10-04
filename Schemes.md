@@ -70,6 +70,11 @@ These schemes point to a specific animal.
 | eu.bovine | European animal life time number |NL 6802 *5082* 9 | EU wide scheme with a countryprefix, but different than the one above?  [RVO on levensnummers](http://www.rvo.nl/onderwerpen/agrarisch-ondernemen/dieren/dieren-registreren/runderen/oormerken-voor-runderen) | |
 | us.bovine | US animal life time number |US 123456789 | US herdbook number | |
 
+## Animals.CoatColor
+This schemes point to a specific coat-color of animals
+| id  | name  | example| region & issuing party  | RegEx |
+|---|---|---|---|---|
+de.lkv-nrw.ian | Codeset Fellfarbe 810026 | 1 - schwarz | DE - LKV | |
 
 ## Legal entities / companies
 
