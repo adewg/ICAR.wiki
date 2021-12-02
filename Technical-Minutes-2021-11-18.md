@@ -4,8 +4,8 @@
 ## Agenda:
 Items to discuss today are:  a streaming API for bulk data sharing or update; type classification; how to use UTC time when only date is needed.
 
-## 1.  How to use UTC time when only date is needed (#Dealing with time](https://github.com/adewg/ICAR/wiki/Design-Principles))
-Thomas raised the question of how to use UTC time when only the date is needed.  Arjan pointed out that *Dealing with time* is included in the Design Principles.
+## 1.  How to use UTC time when only date is needed 
+Thomas raised the question of how to use UTC time when only the date is needed.  Arjan pointed out that [Dealing with time](https://github.com/adewg/ICAR/wiki/Design-Principles) is included in the Design Principles.
 
 ## 2.  Draft generic API ([#263](https://github.com/adewg/ICAR/pull/263))
 The pull request is a draft outline of the generic data sharing specification and also plays with ideas around semantic typing, identifiers on resource level.  That is, it plays around with some ideas highlighted in the original issue [#257](https://github.com/adewg/ICAR/issues/257).  
