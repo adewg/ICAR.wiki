@@ -169,6 +169,17 @@ As ICAR we propose the following list of possible feed properties:
 | FE | Iron| essential minerals| g/kg DM |
 | AL | Aluminium| essential minerals| g/kg DM |
 
+## Statistics
+For the metrics for which statistics are calculated can be defined in a scheme.
+We intend to make an ICAR scheme to list metrics that are commonly used. Scheme = "org.icar".
+In the statistics resource there is next to de metric scheme also the possibility to include a unit.
+
+| Milk | statistics for milk |
+| Fat | statistics for fat |
+| Protein | statistics for protein |
+| Scc | statistics for somatic cells |
+| Insemination | statistics for inseminations |
+
 ## Others
 
 | id | name | description |
@@ -183,4 +194,4 @@ As ICAR we propose the following list of possible feed properties:
 |nl.skal | skal-nummer| not applicable |
 |de.vvvo | vvvo-nummer Duitsland | VVVO-number |
 |be.bslgnr | beslagnummer België, Sanitel | Number issued to a veterinary unit, mostly a farm location, by FAVV |
-|nl.egnr | EG-nummer | Number iisued by the Dutch NVWA for companies with a recognition, registration or license |
+|nl.egnr | EG-nummer | Number issued by the Dutch NVWA for companies with a recognition, registration or license |
