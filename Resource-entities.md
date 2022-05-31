@@ -13,6 +13,7 @@ The following resource entities are defined in the ADE standard. These are desig
 | icarRationResource | 1.2 | Defines a ration made of multiple feeds. |
 | icarReproEmbryoResource | 1.0 | Describes an embryo - used in reproduction events. |
 | icarReproSemenStrawResource | 1.0 | Describes a semen straw - used in reproduction events. |
+| icarStatisticsResource | 1.3 | Used to deliver calculated statistics for groups of animals. |
 
 ## Event Resources
 The following resources are "events" which represent observations or actions recorded for animals.
@@ -36,11 +37,13 @@ The following resources are "events" which represent observations or actions rec
 | | icarReproStatusObservedEventResource | 1.1 | Modifies reproductive status of an animal based on observation (rather than an event such as mating, parturition, pregnancy check or abortion). |
 | **Performance** | icarConformationScoreEventResource | 1.1 | Records numeric conformation scores in one of the recognised categories. |
 | | icarWeightEventResource | 1.0 | Records the live weight of an animal. |
+| | icarGroupWeightEventResource | 1.3 | Records sampled weights for a group of animals. |
 | **Group Management** | icarAnimalSetJoinEventResource | 1.1 | Records an animal joining or being allocated to an animal set. |
 | | icarAnimalSetLeaveEventResource | 1.1 | Records an animal leaving or being removed from an animal set. |
 | **Health** | icarDiagnosisEventResource | 1.1 | Records an animal being diagnosed with a disease or issue. |
 | | icarTreatmentEventResource | 1.1 | Records an individual health treatment (medicine and/or procedure) for an animal. |
 | | icarTreatmentProgramEventResource | 1.1 | Records a programme of treatments (medicine or procedure) for an animal. This may be specified as a course summary or an array of individual treatment events. |
+| | icarGroupTreatmentEventResource | 1.3 | Records a treatment applied to a group of animals. |
 | **Feeding** | icarFeedIntakeEventResource | 1.2 | Records feeding or feed intake of individual animals. |
 
 ## Summary or Calculated Resources
