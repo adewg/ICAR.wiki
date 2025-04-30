@@ -57,7 +57,7 @@ We expect the filter list to grow based on use cases. As such, to be able to tra
 |                |  meta-created-from & meta-created-to | select a range for the created timestamp |
 |                |  meta-creator | select the creator of the record |
 |                |  meta-validFrom & meta-validTo | select a range in which the record is valid |
-| _deprecated_   | start-date-time | prefer to use meta-modified-from |
+|                | start-date-time | range filter based on event date - prefer to use meta-modified-from |
 |                | end-date-time | prefer to use meta-modified-to |
 | _common_       |  animal-id + animal-scheme | select a specific animal  |
 |                |  location-id + location-scheme | select a specific location  |
