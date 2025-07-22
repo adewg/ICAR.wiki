@@ -41,6 +41,25 @@ In the Netherlands, a similar list of identifier schemes are managed by [AgroCon
 
 # Identifier Schemes
 
+| Identifier Type | Identifies | Well-known Identifiers |
+| --- | --- | --- |
+| icarAnimalIdentifierType | Animal | [well-known/icarAnimalIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarAnimalIdentifierType.md) |
+| icarBreedIdentifierType | Breeds | [well-known/icarBreedIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarBreedIdentifierType.md) |
+| icarBVBaseIdentifierType | Estimated breeding values and objectives | [well-known/icarBVBaseIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarBVBaseIdentifierType.md) |
+| icarCarcassMetricIdentifierType | Carcass Metrics| [well-known/icarCarcassMetricIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarCarcassMetricIdentifierType.md) |
+| icarDeviceRegistrationIdentifierType| Device registration types | [well-known/icarDeviceRegistrationIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarDeviceRegistrationIdentifierType.md) |
+| icarDiagnosisIdentifierType | Diagnosis or disease coding | [well-known/icarDiagnosisIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarDiagnosisIdentifierType.md) |
+| icarFeedIdentifierType | Stock feeds | [well-known/icarFeedIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarFeedIdentifierType.md) |
+| icarLocationIdentifierType | Locations or herds | [well-known/icarLocationIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarLocationIdentifierType.md) |
+| icarMedicineIdentifierType | Medicine registrations | [well-known/icarMedicineIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarMedicineIdentifierType.md) |
+| icarMetricTypeIdentifier | Metrics for statistics | [well-known/icarMetricTypeIdentifier.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarMetricTypeIdentifier.md) |
+| icarProductIdentifierType | Produce IDs for inventory | [well-known/icarProductIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarProductIdentifierType.md) |
+| icarPropertyIdentifierType | Testable properties for feeds or milk | [well-known/icarPropertyIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarPropertyIdentifierType.md) |
+| icarReasonIdentifierType | Extended reasons for death or departure | [well-known/icarReasonIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarReasonIdentifierType.md) |
+| icarTraitLabelIdentifierType | Trait codes for recording services | [well-known/icarTraitLabelIdentifierType.md](https://github.com/adewg/ICAR/blob/ADE-1/well-known/icarTraitLabelIdentifierType.md) |
+
+The tables below show other examples - these are not all definitive - the well-known lists above should be used instead.
+
 ## Farms / locations
 
 | id  | name  | example| region & issuing party  | RegEx |
@@ -60,16 +79,6 @@ In the Netherlands, a similar list of identifier schemes are managed by [AgroCon
 | nl.tnk  | milk tank id |  123456 | Dutch scheme for indicating milk tanks. Issued by dairy factories. Is the same as the FTN without the factory prefix. Use of nl.ftn is preferred since those are nationally unique. | |
 | nl.plnt  | plant id  |  123 | Dutch scheme for indicating dairy plants. Issued by AgroConnect. | |
 
-
-## Animals
-These schemes point to a specific animal.
-
-| id  | name  | example| region & issuing party  | RegEx |
-|---|---|---|---|---|
-| eu.animalId  | LOM  |  276000312312345 | EU wide scheme with a country prefix, combining multiple national schemes. Is used by transponders. First 3 positions is country code , e.g. 276=DE, is numeric, 15 digits. | |
-| eu.bovine | European animal life time number |NL 6802 *5082* 9 | EU wide scheme with a countryprefix, but different than the one above?  [RVO on levensnummers](http://www.rvo.nl/onderwerpen/agrarisch-ondernemen/dieren/dieren-registreren/runderen/oormerken-voor-runderen) | |
-| us.bovine | US animal life time number |US 123456789 | US herdbook number | |
-
 ## Animals.CoatColor
 This schemes point to a specific coat-color of animals
 | id  | name  | example| region & issuing party  | RegEx |
@@ -86,8 +95,6 @@ These schemes point to a legal entity. One that can be authenticated and is auth
 | be.onn | Chamber of commerce number (Ondernemersnummer) | | Used in Belgium. Issued by the 'Kruispuntbank voor Ondernemingen', can be checked at e.g. [fgov](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=nl) | |
 | eu.euid | European standard for registration id's | NLNHR.64039641 | https://e-justice.europa.eu/content_find_a_company-489-en.do?clang=en | concatenation of: `country + org + national registration number` |
 
-
-# Enum types
 
 ## Feed types
 
