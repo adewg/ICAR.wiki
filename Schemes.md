@@ -181,6 +181,8 @@ For the metrics for which statistics are calculated can be defined in a scheme.
 We intend to make an ICAR scheme to list metrics that are commonly used. Scheme = "org.icar".
 In the statistics resource there is next to de metric scheme also the possibility to include a unit.
 
+| id | description |
+| --- | --- | 
 | Milk | statistics for milk |
 | Fat | statistics for fat |
 | Protein | statistics for protein |
